@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Run and Hide (Continued)</name>
   <packageId>Mlie.RunAndHide</packageId>
-  <author>Mlie</author>
+  <author>Linq</author>
   <url>https://github.com/emipa606/RunAndHide</url>
   <supportedVersions>
     <li>1.0</li>
@@ -66,5 +66,5 @@ Compatible with every mod and can be installed on existing saves.
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2022480344][img]https://img.shields.io/github/v/release/emipa606/RunAndHide?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags: safety, fleeing</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.1</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.2</modVersion>
 </ModMetaData>

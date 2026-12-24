@@ -66,6 +66,6 @@ Compatible with every mod and can be installed on existing saves.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2022480344][img]https://img.shields.io/github/v/release/emipa606/RunAndHide?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | safety, fleeing</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2022480344][img]https://img.shields.io/github/v/release/emipa606/RunAndHide?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | fleeing, safety</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
 </ModMetaData>
